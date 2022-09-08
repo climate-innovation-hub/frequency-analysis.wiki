@@ -37,14 +37,20 @@ The fitting itself is performed using either **Maximum Likelihood Estimation** (
 In terms of Python packages for performing extreme value analysis,
 **xclim** has basic [frequency analysis](https://xclim.readthedocs.io/en/stable/notebooks/frequency_analysis.html)
 functionality that scales to large arrays using xarray and dask.
-
+It's presumably built upon the [scipy genextremes](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.genextreme.html) library.
 What's missing from xclim is any functionality for assessing extreme value analysis,
 such as goodness of fit metrics, confidence intervals,
 [QQ-plots](https://en.wikipedia.org/wiki/Q%E2%80%93Q_plot) or
 [PP-plots](https://en.wikipedia.org/wiki/P%E2%80%93P_plot).
 Much of this is included with [pyextremes](https://georgebv.github.io/pyextremes/),
-but it really only setup to handle a single time series (as opposed to gridded data)
+but it's really only setup to handle a single time series (as opposed to gridded data)
 so it's necessary to extract a grid point of interest.
 
+There are a bunch of other libraries that look either incomplete or no longer supported such as
+[scikit-extremes](https://scikit-extremes.readthedocs.io/),
+[evt](https://evt.readthedocs.io) and
+[thresholdmodeling](https://github.com/iagolemos1/thresholdmodeling).
+It doesn't appear the [extremes value functionality from NCL](https://www.ncl.ucar.edu/Document/Functions/extval.shtml)
+has been implemented in geocat-comp.
 
 # Evaluation
