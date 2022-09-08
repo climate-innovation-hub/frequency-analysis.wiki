@@ -16,9 +16,7 @@ Once you've got your set of extreme values,
 the next step is to fit a statistical model to those data.
 For Block Maxima extremes the **Generalised Extreme Value Distribution** (GEVD) family of continuous probability distributions is used,
 whereas for Peaks Over Threshold it's the **Generalised Pareto Distribution** (GPD) family.
-
-
-
+The fitting itself is performed using either **Maximum Likelihood Estimation** (MLE) or **Probability Weighted Moments** (PWM).
 
 > **The GEV distribution**
 >
@@ -32,3 +30,7 @@ whereas for Peaks Over Threshold it's the **Generalised Pareto Distribution** (G
 > (greater than 0 is Fréchet, less than 0 is Weibull and zero is Gumbel because it only has two parameters),
 > the scale parameter indicates how spread out the distribution and
 > the location gives an idea of the central tendency (i.e. close to where the mean/median is).
+
+# Software
+
+
