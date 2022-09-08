@@ -6,6 +6,7 @@ either the Block Maxima or Peaks Over Threshold method.
 **Block Maxima** extreme values are extracted by selecting a block size (typically 1 year),
 then partitioning your time series data into equal consecutive blocks of this size
 and taking the maximum value from each block.
+This is the simpler / more common method.
 
 **Peaks Over Threshold** extreme values are extracted by choosing a threshold and selecting values higher or lower
 (depending on which extreme process is analysed) than the threshold value.
@@ -33,4 +34,17 @@ The fitting itself is performed using either **Maximum Likelihood Estimation** (
 
 # Software
 
+In terms of Python packages for performing extreme value analysis,
+**xclim** has basic [frequency analysis](https://xclim.readthedocs.io/en/stable/notebooks/frequency_analysis.html)
+functionality that scales to large arrays using xarray and dask.
 
+What's missing from xclim is any functionality for assessing extreme value analysis,
+such as goodness of fit metrics, confidence intervals,
+[QQ-plots](https://en.wikipedia.org/wiki/Q%E2%80%93Q_plot) or
+[PP-plots](https://en.wikipedia.org/wiki/P%E2%80%93P_plot).
+Much of this is included with [pyextremes](https://georgebv.github.io/pyextremes/),
+but it really only setup to handle a single time series (as opposed to gridded data)
+so it's necessary to extract a grid point of interest.
+
+
+# Evaluation
